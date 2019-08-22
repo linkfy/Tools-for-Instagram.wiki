@@ -1,0 +1,19 @@
+# List of scripts
+By default all the scripts are async. Use await for concurrent execution.
+
+* login
+* getUserInfo
+* getFollowers
+* likeUrl
+* likePost
+* likeMediaId
+* recentHashtagList
+* recentLocationList
+* topHashtagList
+* topLocationList
+* followUser
+* unfollowUser
+
+### Useful functions
+* loadScripts : load all scripts on the global scope
+* sleep(seconds) : sleep for desired seconds
