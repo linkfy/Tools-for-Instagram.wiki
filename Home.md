@@ -13,6 +13,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * topLocationList
 * followUser || followUser(ig, accountName, forceUnfollow = true)
 * unfollowUser(ig, accountName) || unfollowUser(ig, accountName, forceUnfollow = true)
+* getLikeActivityByHours()
 
 ### Useful functions
 * loadScripts : load all scripts on the global scope
