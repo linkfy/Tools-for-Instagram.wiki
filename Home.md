@@ -11,8 +11,8 @@ By default all the scripts are async. Use await for concurrent execution.
 * recentLocationList
 * topHashtagList
 * topLocationList
-* followUser || followUser(ig, accountName, forceUnfollow = true)
-* unfollowUser(ig, accountName) || unfollowUser(ig, accountName, forceUnfollow = true)
+* followUser || followUser(ig, accountName, force = true)
+* unfollowUser(ig, accountName) || unfollowUser(ig, accountName, force = true)
 * getLikeActivityByHours()
 
 ### Useful functions
