@@ -11,8 +11,8 @@ By default all the scripts are async. Use await for concurrent execution.
 * recentLocationList
 * topHashtagList
 * topLocationList
-* followUser
-* unfollowUser
+* followUser || followUser(ig, accountName, forceUnfollow = true)
+* unfollowUser(ig, accountName) || unfollowUser(ig, accountName, forceUnfollow = true)
 
 ### Useful functions
 * loadScripts : load all scripts on the global scope
