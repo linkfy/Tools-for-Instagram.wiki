@@ -16,7 +16,6 @@ By default all the scripts are async. Use await for concurrent execution.
 * getLikeActivityByHours()
 
 ### Useful functions
-* loadScripts : load all scripts on the global scope
 * sleep(seconds) : sleep for desired seconds
 * ig.loggedInUser : gives the user information
 * ig.save() : save Database
