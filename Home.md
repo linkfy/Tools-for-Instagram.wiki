@@ -14,6 +14,9 @@ By default all the scripts are async. Use await for concurrent execution.
 * followUser || followUser(ig, accountName, force = true)
 * unfollowUser(ig, accountName) || unfollowUser(ig, accountName, force = true)
 * getLikeActivityByHours()
+* getFollowActivityByHours()
+* getUnfollowActivityByHours()
+* isTimeInRange()
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
