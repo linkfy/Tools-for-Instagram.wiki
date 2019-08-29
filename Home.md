@@ -18,6 +18,9 @@ By default all the scripts are async. Use await for concurrent execution.
 * getFollowActivityByHours()
 * getUnfollowActivityByHours()
 * isTimeInRange()
+* getLikeActivityFromHourToNow()
+* lastLikeMinutesAgo()
+
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
