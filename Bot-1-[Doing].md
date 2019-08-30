@@ -8,9 +8,9 @@ Future work:
 
 ## How likes are going to be distributed
 
-We don't want to do more than 20 Likes per hour, for that reason we are going to use 6 intervals on the app.
+We don't want to do more than 100 Likes per day, we are going to use 6 intervals on the app.
 
-In this way we are going to distribute 15 likes per hour in 6-hour intervals, doing 90 likes per hour.
+In this way we are going to distribute 15 likes per hour in 6-hour intervals, doing 90 likes per day.
 
 
 Interval | Starting | Ending
