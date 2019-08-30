@@ -20,7 +20,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * isTimeInRange()
 * getLikeActivityFromHourToNow()
 * lastLikeMinutesAgo()
-
+* likeIntervalForRecentHashtags()
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
