@@ -2,6 +2,8 @@
 By default all the scripts are async. Use await for concurrent execution.
 
 * login
+* loadConfig()
+* removeCookie()
 * getUserInfo
 * getFollowers
 * likeUrl
@@ -19,8 +21,12 @@ By default all the scripts are async. Use await for concurrent execution.
 * getUnfollowActivityByHours()
 * isTimeInRange()
 * getLikeActivityFromHourToNow()
+* getFollowActivityFromHourToNow()
 * lastLikeMinutesAgo()
+* lastFollowMinutesAgo()
 * likeRecentHashtagsByIntervals()
+* followRecentHashtagsByIntervals()
+
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
