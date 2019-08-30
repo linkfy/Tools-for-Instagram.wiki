@@ -24,14 +24,22 @@ Interval | Starting | Ending
 
 Each Interval will send 15 likes with a fixed delay of 3 minutes between like.
 
-Like | Starting Minute| Wait until next like
---- | --- | ---
-1   | 1   | 4
-2   | 4   | 7
-3   | 7   | 10
-3   | 7   | 10
-3   | 7   | 10
-3   | 7   | 10
-3   | 7   | 10
+Like | Starting Minute 
+--- | --- | 
+1   | 1   | 
+2   | 4   | 
+3   | 7   | 
+4   | 10   | 
+5   | 13   | 
+6   | 16   | 
+7   | 19   | 
+8   | 22   | 
+9   | 25   | 
+10  | 28   | 
+11  | 31   | 
+12  | 34   | 
+13  | 37   | 
+14  | 40   | 
+15  | 43   | 
 
 As you can see we need 2 minutes to send a like to get a total of 5 likes per Iteration. Our bot will do every iteration as a single function that will wait between 1.5 or 2 minutes to send a like.
