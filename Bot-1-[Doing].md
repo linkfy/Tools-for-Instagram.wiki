@@ -48,3 +48,27 @@ As you can see we use 3 minutes to send a like to get a total of 15 likes per It
 ```javascript
 let likeInterval = likeRecentHashtagsByIntervals(account, intervals, hashtags, 15, 3);
 ```
+
+
+## How follows are going to be distributed
+
+Following the same logic, we are going to send 13 follows per Interval and wait 4 minutes between follow, we need 52 minutes to do it in each interval, at the end of the day it will be a total of 78 follows.
+
+```javascript
+let followInterval = followRecentHashtagsByIntervals(account, intervals, hashtags, 15, 3);
+```
+
+## Managing spam errors
+
+As an experimental bot we can get Spam errors on our requests some times, for this reason we can manage the rejections at the end of the code and try to delete the cookies from our Instagram session and generate a new one making a new login()
+
+```javascript
+process.on('unhandledRejection', async function(err) {
+        console.log(err.response.body);
+        if(err.name == "IgActionSpamError") {
+            console.log("Spam Error, trying to regenerate the cookie".red);
+            await removeCookie(ig);
+            ig = await login();
+        }
+    });
+```
