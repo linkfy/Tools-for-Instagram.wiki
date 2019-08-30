@@ -1,6 +1,7 @@
 ## Previous information
-The bot will be operating from 7 AM to 11 PM
-- 📝 Actually, we are going to be working on the 'likes'
+* The bot will be operating from 7 AM to 11 PM. <br>
+* This bot we will be liking content based on recent posts of the desired hashtags.
+- [ ] Actually, we are going to be working on the 'likes'
 
 Future work:
 - [ ] Follows
@@ -42,4 +43,8 @@ Like | Starting Minute
 14  | 40   | 
 15  | 43   | 
 
-As you can see we need 2 minutes to send a like to get a total of 5 likes per Iteration. Our bot will do every iteration as a single function that will wait between 1.5 or 2 minutes to send a like.
+As you can see we use 3 minutes to send a like to get a total of 15 likes per Iteration. Our bot will do every iteration as a single function.
+
+```javascript
+let likeInterval = likeRecentHashtagsByIntervals(account, intervals, hashtags, 15, 3);
+```
