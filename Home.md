@@ -26,7 +26,8 @@ By default all the scripts are async. Use await for concurrent execution.
 * lastFollowMinutesAgo()
 * likeRecentHashtagsByIntervals()
 * followRecentHashtagsByIntervals()
-
+* viewStoriesFromId(ig, userId)
+* viewStoriesFromUser(ig, username)
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
