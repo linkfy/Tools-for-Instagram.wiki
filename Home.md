@@ -6,6 +6,9 @@ By default all the scripts are async. Use await for concurrent execution.
 * removeCookie()
 * getUserInfo
 * getFollowers
+* getFollowing
+* readFollowers
+* readFollowing
 * likeUrl
 * likePost
 * likeMediaId
@@ -28,6 +31,8 @@ By default all the scripts are async. Use await for concurrent execution.
 * followRecentHashtagsByIntervals()
 * viewStoriesFromId(ig, userId)
 * viewStoriesFromUser(ig, username)
+* viewStoriesFromFollowers(ig, username)
+* viewStoriesFromFollowing(ig, username)
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
