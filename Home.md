@@ -7,6 +7,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * getUserInfo
 * getFollowers
 * getFollowing
+* getUserRecentPosts(ig, username)
 * readFollowers
 * readFollowing
 * likeUrl
