@@ -1,7 +1,7 @@
 # List of scripts
 By default all the scripts are async. Use await for concurrent execution.
 
-* login
+* login(username, password, proxy = null, verificationMode = 0) // 0 = sms
 * loadConfig()
 * removeCookie()
 * getUserInfo
