@@ -37,6 +37,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * viewStoriesFromFollowing(ig, username)
 * getRecentPostLikers(ig, post)
 * getRecentPostLikersByUsername(ig, username)
+* requestLivestream(ig)
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
