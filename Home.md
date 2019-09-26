@@ -38,6 +38,11 @@ By default all the scripts are async. Use await for concurrent execution.
 * getRecentPostLikers(ig, post)
 * getRecentPostLikersByUsername(ig, username)
 * requestLivestream(ig)
+* commentMediaId
+* getMediaIdInfo
+* uploadPicture
+* detectFaces [Doing]
+* imageHaveFaces [Doing]
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
