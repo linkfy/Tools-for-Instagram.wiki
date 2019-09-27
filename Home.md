@@ -44,6 +44,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * detectFaces [Doing]
 * imageHaveFaces [Doing]
 * urlToMediaId(ig, url)
+* getMediaType(ig, mediaIdOrUrl) //photo, video, album
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
