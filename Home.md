@@ -40,6 +40,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * requestLivestream(ig)
 * commentMediaId
 * getMediaIdInfo
+* getMediaUrlInfo
 * uploadPicture
 * detectFaces [Doing]
 * imageHaveFaces [Doing]
