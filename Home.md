@@ -43,6 +43,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * uploadPicture
 * detectFaces [Doing]
 * imageHaveFaces [Doing]
+* urlToMediaId(ig, url)
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
