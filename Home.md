@@ -47,6 +47,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * getMediaType(ig, mediaIdOrUrl) //photo, video, album
 * getPhotoUrl(ig, "https://www.instagram.com/p/B2znCG_gUt-/",  hd = false)) by default HD is true
 * commentPost(ig, post, comment, commentIfAlreadyCommented = false)
+* unfollowById(ig, id)
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
