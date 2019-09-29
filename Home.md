@@ -49,7 +49,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * getPhotoUrl(ig, "https://www.instagram.com/p/B2znCG_gUt-/",  hd = false)) by default HD is true
 * commentPost(ig, post, comment, commentIfAlreadyCommented = false)
 * unfollowById(ig, id)
-* getCommentsOnPostById(ig, id, maxComments=20)
+* getPostCommentsById(ig, id, maxComments=20)
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
