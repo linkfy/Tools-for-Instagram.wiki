@@ -50,6 +50,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * commentPost(ig, post, comment, commentIfAlreadyCommented = false)
 * unfollowById(ig, id)
 * getPostCommentsById(ig, id, maxComments=20)
+* getMyLastFollowers(ig)
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
