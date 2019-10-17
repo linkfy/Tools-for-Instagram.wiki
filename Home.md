@@ -52,6 +52,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * getPostCommentsById(ig, id, maxComments=20)
 * getMyLastFollowers(ig)
 * setAntiBanMode(ig, mode = true)
+* executeAntiBanChecks(ig)
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
