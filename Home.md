@@ -18,6 +18,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * topHashtagList
 * topLocationList
 * followUser || followUser(ig, accountName, force = true)
+* followById
 * followUserByPost()
 * unfollowUser(ig, accountName) || unfollowUser(ig, accountName, force = true)
 * getLikeActivityByHours()
@@ -53,6 +54,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * getMyLastFollowers(ig)
 * setAntiBanMode(ig, mode = true)
 * executeAntiBanChecks(ig)
+
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
