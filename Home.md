@@ -51,6 +51,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * unfollowById(ig, id)
 * getPostCommentsById(ig, id, maxComments=20)
 * getMyLastFollowers(ig)
+* setAntiBanMode(ig, mode = true)
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
