@@ -54,7 +54,8 @@ By default all the scripts are async. Use await for concurrent execution.
 * getMyLastFollowers(ig)
 * setAntiBanMode(ig, mode = true)
 * executeAntiBanChecks(ig)
-* getStoriesFromId(ig, id) 
+* getStoriesFromId(ig, id)
+* executeWorker({workerName, accountLoginFile, timeout = Infinity})
 
 
 ### Useful functions
