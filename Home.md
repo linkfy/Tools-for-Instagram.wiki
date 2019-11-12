@@ -57,6 +57,10 @@ By default all the scripts are async. Use await for concurrent execution.
 * getStoriesFromId(ig, id)
 * executeWorker({workerName, accountLoginFile, timeout = Infinity})
 
+### Scrapper functions
+#### No login required
+* spider.getUserInfo(username)
+* spider.userHasStories(username)
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
