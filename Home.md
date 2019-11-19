@@ -56,7 +56,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * executeAntiBanChecks(ig)
 * getStoriesFromId(ig, id)
 * executeWorker({workerName, accountLoginFile, timeout = Infinity})
-
+* executeAdvancedWorker({workerName, variables: {}, timeout = Infinity})
 ### Scrapper functions
 #### No login required
 * spider.getUserInfo(username)
