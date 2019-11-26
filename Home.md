@@ -61,7 +61,7 @@ By default all the scripts are async. Use await for concurrent execution.
 #### No login required
 * spider.getUserInfo(username)
 * spider.userHasStories(username)
-* spider.getUserLikers(username, proxyConfig = undefined) //The proxyConfig = {} must follow axios format
+* spider.getUserLikers(username, maxUsers, proxyConfig = undefined) //The proxyConfig = {} must follow axios format
 
 ### Useful functions
 * sleep(seconds) : sleep for desired seconds
