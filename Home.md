@@ -44,7 +44,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * commentMediaId
 * getMediaIdInfo
 * getMediaUrlInfo
-* uploadPicture
+* uploadPicture(ig, caption, picturePath, namesToTag = [])
 * detectFaces [Doing]
 * imageHaveFaces [Doing]
 * urlToMediaId(ig, url)
