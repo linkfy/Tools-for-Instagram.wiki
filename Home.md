@@ -45,6 +45,7 @@ By default all the scripts are async. Use await for concurrent execution.
 * getMediaIdInfo
 * getMediaUrlInfo
 * uploadPicture(ig, caption, picturePath, namesToTag = [])
+* uploadPictureByUrl(ig, caption, pictureUrl);
 * detectFaces [Doing]
 * imageHaveFaces [Doing]
 * urlToMediaId(ig, url)
